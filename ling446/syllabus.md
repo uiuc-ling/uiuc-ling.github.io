@@ -4,7 +4,7 @@ img: wave.png
 <!-- img_link: assets/img/wave.png -->
 url_home: index.html
 url_git: https://github.com/uiuc-ling
-url_campuswire: https://campuswire.com/c/G7CCDD508
+url_campuswire: https://piazza.com/class/mxeuigzmtsp5oy
 txt_home: LING446
 title: LING446 - Syllabus
 active_tab: syllabus 
@@ -48,9 +48,7 @@ active_tab: syllabus
 	* Walk-in: **3:30 - 4:30 PM Thursdays**
 	* Office: LCLB 4096
 	
-* Teaching Assistant [Mingyue Huo](https://linguistics.illinois.edu/directory/profile/mhuo5):
-<!-- 	* Online: **2:00 - 3:00 PM Wednesdays**  -->
-<!-- 	* [Zoom link](https://illinois.zoom.us/j/84659508717?pwd=NHa20nJi5ZbWx4uLvJK9oQngr1JDJf.1) -->
+<!-- * Teaching Assistant [Yixin Gu](https://linguistics.illinois.edu/directory/profile/yixingu2): -->
 
 	
 
@@ -65,7 +63,7 @@ active_tab: syllabus
 
 * *Allen B. Downey*, "Think DSP - Digital Signal Processing in Python", Green Tea Press, 2014. [Available for free in multiple formats](https://greenteapress.com/wp/think-dsp/)
 
-* *Guido van Rossum, et al.*, "[The Python Language Reference](https://docs.python.org/3.13/reference/index.html)". [Available for free in multiple formats](https://www.python.org/ftp/python/doc/3.13.11/)
+* *Guido van Rossum, et al.*, "[The Python Language Reference](https://docs.python.org/3.14/reference/index.html)". [Available for free in multiple formats](https://www.python.org/ftp/python/doc/3.14.10/)
 
 	This book is the authoritative reference manual for Python 3.
    
@@ -82,7 +80,7 @@ active_tab: syllabus
 
 * Students are expected to have their own computers for after-class exercises and assignments.
 
-* The programming language used in this course is **Python 3.13**. 
+* The programming language used in this course is **Python 3.14**. 
 
 	Students are responsible for installing the programming environment on their own computers. It is recommended to install Python and relevant modules via [Anaconda Distribution](https://www.anaconda.com/download).
 	
@@ -109,7 +107,7 @@ active_tab: syllabus
 * Students are responsible for **all** of the material covered in lab sessions.
 * Students are responsible for **all** of the material covered in homework.
 <!-- * Students are responsible for **all** of the material covered in the final project. -->
-* Students are responsible for **all** of the material covered in public Campuswire posts. This includes clarifications to homework instructions.
+* Students are responsible for **all** of the material covered in public Piazza posts. This includes clarifications to homework instructions.
 * Students are responsible for informing the instructors of any issues that they have encountered during the course promptly.
 * Students are responsible for the **originality** of their solutions/code. 
 
@@ -194,11 +192,11 @@ Should an incident occur in which a student is believed to have violated academi
 
 If a student will be absent from class for any reason, the student is expected to inform the course instructor and the TA ahead of time should the student wish to receive penalty-free credit:
 
-* Each absence must be separately reported ahead of time via a private post on Campuswire to the instructor and TA
-* Each Campuswire post must be filed under the "Excused absence" category
-* Each Campuswire post must list the date of the absence
-* Each Campuswire post must list the reason for the absence
-* Each Campuswire post must mention whether or not makeup credit is being requested
+* Each absence must be separately reported ahead of time via a private post on Piazza to the instructor and TA
+* Each Piazza post must be filed under the "Excused absence" category
+* Each Piazza post must list the date of the absence
+* Each Piazza post must list the reason for the absence
+* Each Piazza post must mention whether or not makeup credit is being requested
 
 No penalty-free credit will be granted if the procedure is not strictly followed. However, **penalty-free credits from excused absence can be no more than 30% of the total Attendance credits presented above**. Once penalty-free credits reach the limit, no more credit will be granted for any form of absence.
 
@@ -215,8 +213,8 @@ It is understood that illness and other extraordinary events do occur from time 
 
 If a student wishes to make use of a penalty-free late day, the student must do **all** of the following **prior to the current assignment deadline**:
 
-* Post a private Campuswire message to the instructor and the TA:
-  * The message must be filed under the Campuswire category for that homework assignment.
+* Post a private Piazza message to the instructor and the TA:
+  * The message must be filed under the Piazza category for that homework assignment.
   * The title of the message must be "Penalty-free late day (X of 4)", where X is replaced by the number 1, 2, 3 or 4.
   * In the body of the message, the student must explicitly request the use of a penalty-free late day.
 * In the student's git repository for the assignment, the student must note the request in the appropriate file, check in the changes, and push the changes to the remote repository.
