@@ -11,7 +11,7 @@ active_tab: syllabus
 ---
 
 
-# Syllabus (Spring 2026)
+# Syllabus (Spring 2027)
 
 * [Logistics](#logistics)
   * [Course time and venue](#course-time-and-venue)
@@ -48,7 +48,7 @@ active_tab: syllabus
 	* Walk-in: **3:30 - 4:30 PM Thursdays**
 	* Office: LCLB 4096
 	
-<!-- * Teaching Assistant [Yixin Gu](https://linguistics.illinois.edu/directory/profile/yixingu2): -->
+* Teaching Assistant [Yixin Gu](https://linguistics.illinois.edu/directory/profile/yixingu2)
 
 	
 
