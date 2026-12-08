@@ -128,7 +128,7 @@ Students who do so are expected to attain the learning goals and outcomes.
  -->
 
 
-
+<!--
 ## Grading
 
 Students will be assessed on the extent to which they have attained the learning goals & outcomes. This assessment will be primarily hands-on, assessed through a combination of practical exercises in a computer lab, homework assignments, and projects.
@@ -143,7 +143,6 @@ Grades will be assessed on a 100-point scale:
 * Lab exercises, after-class programming and scripting assignments will make up 70% of the overall grade:
 	* Lab exercise: **35%**
 	* Bi-weekly homework: **35%**
-<!-- 	* Final project: **15%** -->
 
 Grading on a curve will not be used. The final letter grade for this course will be converted from the numeric grade using the following table:
 
@@ -162,6 +161,7 @@ Grading on a curve will not be used. The final letter grade for this course will
 | 62.00 - 67.99      	|      | D       		|
 | 60.00 - 61.99     	|      | D-       		|
 | < 60.00		     	|      | F       		|
+-->
 
 
 ## DRES
