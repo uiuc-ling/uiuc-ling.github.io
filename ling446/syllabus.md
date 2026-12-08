@@ -63,7 +63,7 @@ active_tab: syllabus
 
 * *Allen B. Downey*, "Think DSP - Digital Signal Processing in Python", Green Tea Press, 2014. [Available for free in multiple formats](https://greenteapress.com/wp/think-dsp/)
 
-* *Guido van Rossum, et al.*, "[The Python Language Reference](https://docs.python.org/3.14/reference/index.html)". [Available for free in multiple formats](https://www.python.org/ftp/python/doc/3.14.10/)
+* *Guido van Rossum, et al.*, "[The Python Language Reference](https://docs.python.org/3.14/reference/index.html)". [Available for free in multiple formats](https://www.python.org/ftp/python/doc/3.14.11/)
 
 	This book is the authoritative reference manual for Python 3.
    
